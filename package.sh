@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 
 VERSION=$(/usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" Info.plist)
 NAME="SnowDock"
-ARTIFACT="$NAME-$VERSION-beta"
+ARTIFACT="$NAME-$VERSION"
 STAGE="dist/$ARTIFACT"
 RELEASE="release"
 
@@ -21,7 +21,7 @@ ln -s /Applications "$STAGE/Applications"
 
 echo "▸ DMG"
 hdiutil create \
-  -volname "$NAME $VERSION β" \
+  -volname "$NAME $VERSION" \
   -srcfolder "$STAGE" \
   -ov -format UDZO \
   "$RELEASE/$ARTIFACT.dmg" >/dev/null

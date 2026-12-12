@@ -71,11 +71,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             } else {
                 button.title = "❄︎"
             }
-            button.toolTip = "SnowDock β"
+            button.toolTip = "SnowDock"
         }
 
         let menu = NSMenu()
-        let header = NSMenuItem(title: "SnowDock β 0.2.1", action: nil, keyEquivalent: "")
+        let header = NSMenuItem(title: "SnowDock 0.2.1", action: nil, keyEquivalent: "")
         header.isEnabled = false
         menu.addItem(header)
 

@@ -24,7 +24,7 @@ if let idx = CommandLine.arguments.firstIndex(of: "--render-settings") {
 if let idx = CommandLine.arguments.firstIndex(of: "--render-preview") {
     let out = CommandLine.arguments.count > idx + 1
         ? CommandLine.arguments[idx + 1]
-        : "snowdock-beta-preview.png"
+        : "snowdock-preview.png"
     PreviewRenderer.render(to: out)
     exit(0)
 }

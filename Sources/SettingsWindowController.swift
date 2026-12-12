@@ -175,7 +175,7 @@ final class SettingsWindowController: NSWindowController {
         stack.addArrangedSubview(buttonRow)
         buttonRow.widthAnchor.constraint(equalTo: width).isActive = true
 
-        let footer = NSTextField(labelWithString: "v0.2.1 β · 菜单栏常驻 · Dock 顶部积雪")
+        let footer = NSTextField(labelWithString: "v0.2.1 · 菜单栏常驻 · Dock 顶部积雪")
         footer.font = .systemFont(ofSize: 10)
         footer.textColor = .tertiaryLabelColor
         stack.addArrangedSubview(footer)

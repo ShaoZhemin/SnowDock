@@ -30,7 +30,7 @@
 
 ## Install
 
-Download **`SnowDock-0.2.1-beta.dmg`** from the [release page](https://github.com/ShaoZhemin/SnowDock/releases/tag/v0.2.1-beta):
+Download **`SnowDock-0.2.1.dmg`** from the [release page](https://github.com/ShaoZhemin/SnowDock/releases/latest):
 
 1. Open the DMG and drag `SnowDock.app` into **Applications**.
 2. The first time, **right-click → Open** in Applications. SnowDock is a free, non-notarized app, so Gatekeeper will block it once.
@@ -93,7 +93,7 @@ cd SnowDock
 ./build.sh      # produces build/SnowDock.app (arm64 + x86_64)
 open build/SnowDock.app
 
-./package.sh    # produces release/SnowDock-0.2.1-beta.dmg and .zip
+./package.sh    # produces release/SnowDock-0.2.1.dmg and .zip
 ```
 
 `build.sh` compiles arm64 and x86_64 separately, combines them with `lipo` into a Universal 2 binary, then ad-hoc signs the app. Deployment target: macOS 14.0.
@@ -136,7 +136,7 @@ SnowDock/
 - The `CAEmitterLayer` is recreated when the overlay reappears or leaves compact mode, preventing Core Animation from “catching up” and dumping a burst of snow.
 - The rabbit and carrot are 2× `NSImage`s drawn with Core Graphics on their own `CALayer`s. Each hop is a short `CAKeyframeAnimation`; the rabbit lands and pauses for 0.07–0.14 s before the next one.
 
-## Known limitations (beta)
+## Known limitations
 
 - **Bottom Dock only.** A Dock on the left/right side is reported as unsupported.
 - **Dock magnification** can push magnified icons over the snow layer.

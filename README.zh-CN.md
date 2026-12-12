@@ -32,7 +32,7 @@ A thin layer of snow on your macOS Dock — with a little rabbit collecting carr
 
 ## 安装
 
-到 [Releases](https://github.com/ShaoZhemin/SnowDock/releases/tag/v0.2.1-beta) 下载 **`SnowDock-0.2.1-beta.dmg`**：
+到 [Releases](https://github.com/ShaoZhemin/SnowDock/releases/latest) 下载 **`SnowDock-0.2.1.dmg`**：
 
 1. 双击打开 DMG，把 `SnowDock.app` 拖进「应用程序」文件夹。
 2. 第一次打开时在「应用程序」里**右键 → 打开**。
@@ -96,7 +96,7 @@ cd SnowDock
 ./build.sh      # 生成 build/SnowDock.app（arm64 + x86_64）
 open build/SnowDock.app
 
-./package.sh    # 生成 release/SnowDock-0.2.1-beta.dmg 和 .zip
+./package.sh    # 生成 release/SnowDock-0.2.1.dmg 和 .zip
 ```
 
 `build.sh` 分别编译 arm64 和 x86_64，再用 `lipo` 合成 Universal 2，最后 ad-hoc 签名。  
@@ -140,7 +140,7 @@ SnowDock/
 - 飘雪的 `CAEmitterLayer` 在窗口重新出现或离开紧凑模式时重建，避免 CA 补帧造成“突然暴雪”。
 - 小兔子和萝卜用 Core Graphics 画成 2× NSImage，放在独立的 CALayer 上；跳跃是逐段 `CAKeyframeAnimation`，每段落地后停 0.07–0.14 秒再跳下一段。
 
-## 已知限制（β）
+## 已知限制
 
 - **只支持底部 Dock**。Dock 在左侧/右侧时会提示不支持。
 - **Dock 放大**（magnification）时，放大的图标可能越过积雪层。
