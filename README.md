@@ -30,7 +30,7 @@
 
 ## Install
 
-Download **`SnowDock-0.2.1-beta.dmg`** from the [latest release](https://github.com/ShaoZhemin/SnowDock/releases/latest):
+Download **`SnowDock-0.2.1-beta.dmg`** from the [release page](https://github.com/ShaoZhemin/SnowDock/releases/tag/v0.2.1-beta):
 
 1. Open the DMG and drag `SnowDock.app` into **Applications**.
 2. The first time, **right-click → Open** in Applications. SnowDock is a free, non-notarized app, so Gatekeeper will block it once.

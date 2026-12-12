@@ -32,7 +32,7 @@ A thin layer of snow on your macOS Dock — with a little rabbit collecting carr
 
 ## 安装
 
-到 [Releases](https://github.com/ShaoZhemin/SnowDock/releases/latest) 下载 **`SnowDock-0.2.1-beta.dmg`**：
+到 [Releases](https://github.com/ShaoZhemin/SnowDock/releases/tag/v0.2.1-beta) 下载 **`SnowDock-0.2.1-beta.dmg`**：
 
 1. 双击打开 DMG，把 `SnowDock.app` 拖进「应用程序」文件夹。
 2. 第一次打开时在「应用程序」里**右键 → 打开**。
